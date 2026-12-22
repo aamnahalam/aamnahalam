@@ -1,16 +1,42 @@
-## Hi there 👋
+Hey, I’m Aamnah! 👋
 
-<!--
-**aamnahalam/aamnahalam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+💻 Second-year Computer & Information Systems Engineering student at NED University of Engineering & Technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🌱 Currently learning and exploring software development.
+* 💡 Interested in AI/ML, Data Science, and problem-solving.
+* 🛠️ Exploring the connection between hardware and software.
+* 📚 Always learning, experimenting, and building new things.
+* 🎯 Working towards becoming a better developer, one project at a time.
+
+💻 Tech Stack
+
+Languages:
+C++ · Python · C 
+
+Web Development:
+HTML · CSS
+
+Tools:
+Git · GitHub · Multisim
+
+🚀 Featured Projects
+
+* Project 1 – [https://github.com/aamnahalam/FLIGHT-RESERVATION-SYSTEM.git]
+  
+* Project 2 – [https://github.com/aamnahalam/Mystery_Mart.git]
+
+* Project 3 – [https://github.com/aamnahalam/LibrarySystem.git]
+
+* Project 4 -
+[https://github.com/aamnahalam/DSA-TEXT-EDITOR.git]
+
+
+
+📫 Let’s Connect
+
+* GitHub: aamnahalam
+
+⸻
+
+Building, learning, and improving every day. ✨
