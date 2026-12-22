@@ -1,4 +1,4 @@
-![Hi, I'm Aamnah](./aamnah-banner.png)
+![Hi, I'm Aamnah](./IMG_3317.png)
 
 💻 Second-year Computer & Information Systems Engineering student at NED University of Engineering & Technology.
 
