@@ -1,4 +1,4 @@
-Hey, I’m Aamnah! 👋
+Hey, I’m Aamnah! 👋![Hi, I'm Aamnah](./aamnah-banner.png)
 
 
 💻 Second-year Computer & Information Systems Engineering student at NED University of Engineering & Technology.
