@@ -1,41 +1,68 @@
 ![Hi, I'm Aamnah](./IMG_3317.png)
 
-💻 Second-year Computer & Information Systems Engineering student at NED University of Engineering & Technology.
+Computer & Information Systems Engineering Undergraduate | NEDUET
 
-* 🌱 Currently learning and exploring software development.
-* 💡 Interested in AI/ML, Data Science, and problem-solving.
-* 🛠️ Exploring the connection between hardware and software.
-* 📚 Always learning, experimenting, and building new things.
-* 🎯 Working towards becoming a better developer, one project at a time.
+Welcome to my GitHub profile! I’m a second-year Computer & Information Systems Engineering student at NED University of Engineering & Technology, interested in software development, emerging technologies, and solving real-world problems through technology.
 
-💻 Tech Stack
+👩‍💻 About Me
 
-Languages:
-C++ · Python · C 
+* 🎓 Pursuing Computer & Information Systems Engineering at NEDUET.
+* 💻 Building a strong foundation in programming and computer science.
+* 🌱 Continuously learning and exploring new technologies.
+* 🧠 Interested in Artificial Intelligence, Machine Learning, and Data Science.
+* ⚙️ Interested in the integration of hardware and software.
+* 🔍 Enjoy problem-solving, exploring new concepts, and experimenting with ideas.
+* 🚀 Looking forward to gaining practical experience through projects and internships.
 
-Web Development:
-HTML · CSS
+🛠️ Technical Skills
 
-Tools:
-Git · GitHub · Multisim
+Programming Languages
 
-🚀 Featured Projects
+* C
+* C++
+* Python
 
-* Project 1 – [https://github.com/aamnahalam/FLIGHT-RESERVATION-SYSTEM.git]
-  
-* Project 2 – [https://github.com/aamnahalam/Mystery_Mart.git]
+Web Development
 
-* Project 3 – [https://github.com/aamnahalam/LibrarySystem.git]
+* HTML
+* CSS
 
-* Project 4 -
-[https://github.com/aamnahalam/DSA-TEXT-EDITOR.git]
+Tools & Platforms
 
+* Git
+* GitHub
+* Visual Studio Code
+* Multism
+* Qt Creator
 
+🎯 Areas of Interest
 
-📫 Let’s Connect
+* Artificial Intelligence & Machine Learning
+* Data Science & Data Analytics
+* Software Development
+* Algorithms & Problem Solving
+* Computer Systems & Digital Logic
 
-* GitHub: aamnahalam
+📚 Currently Learning
+
+* Strengthening programming fundamentals.
+* Improving data structures and algorithms.
+* Exploring Python applications and libraries.
+* Developing practical software projects.
+* Expanding knowledge of emerging technologies.
+
+🚀 Projects & Contributions
+
+I use GitHub to showcase my academic work, personal projects, and experiments with different technologies.
+
+I’m continuously working on improving my technical skills and turning what I learn into practical projects.
+
+🤝 Connect With Me
+
+* LinkedIn: Aamnah Alam
+* Email: saamnahalam@gmail.com
+* GitHub: @aamnahalam
 
 ⸻
 
-Building, learning, and improving every day. ✨
+⭐ Thank you for visiting my profile! Feel free to explore my repositories and connect with me.
